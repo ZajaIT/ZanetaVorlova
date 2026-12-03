@@ -302,6 +302,7 @@ nav{
     align-items:center;
     gap:14px;
     margin-left:50px;
+    margin-top:16px;
 }
 
 .social-icon{
@@ -620,7 +621,7 @@ object-position:center 75%;
 }
 
 .branch-content p{
-    margin-bottom:12px;
+    margin-bottom:6px;
     line-height:1.7;
     color:#555;
     padding-left:55px;
@@ -628,12 +629,6 @@ object-position:center 75%;
 
 .branch-content .btn{
     margin-left:50px;
-}
-
-
-
-.branch-content p:first-of-type{
-    margin-bottom:22px;
 }
     .address-link{
     color:inherit;
@@ -1389,124 +1384,6 @@ form{
     }
 }
 
-/* DVA VÁNOČNÍ PLAKÁTY */
-
-.christmas-posters{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:20px;
-    max-height:84vh;
-}
-
-.christmas-poster-link{
-    display:block;
-    height:84vh;
-}
-
-.christmas-posters .christmas-modal-image{
-    width:auto;
-    height:100%;
-    max-height:84vh;
-    max-width:43vw;
-    object-fit:contain;
-}
-
-/* ŠIPKY A TEČKY JSOU NA PC SKRYTÉ */
-
-.christmas-slider-arrow,
-.christmas-slider-dots{
-    display:none;
-}
-
-
-/* MOBIL */
-
-@media(max-width:768px){
-
-    .christmas-modal-box{
-        width:94vw;
-    }
-
-    .christmas-posters{
-        display:flex;
-        width:100%;
-        overflow:hidden;
-        justify-content:flex-start;
-        gap:0;
-        max-height:82vh;
-    }
-
-    .christmas-poster-link{
-        min-width:100%;
-        width:100%;
-        height:auto;
-        flex-shrink:0;
-        display:flex;
-        justify-content:center;
-        transition:transform 0.35s ease;
-    }
-
-    .christmas-posters .christmas-modal-image{
-        width:auto;
-        height:auto;
-        max-width:100%;
-        max-height:78vh;
-        object-fit:contain;
-    }
-
-    .christmas-slider-arrow{
-        display:flex;
-        position:absolute;
-        top:45%;
-        transform:translateY(-50%);
-        width:40px;
-        height:40px;
-        border:0;
-        border-radius:50%;
-        background:rgba(255,255,255,0.92);
-        align-items:center;
-        justify-content:center;
-        font-size:27px;
-        cursor:pointer;
-        z-index:15;
-        box-shadow:0 4px 15px rgba(0,0,0,0.2);
-    }
-
-    .christmas-slider-prev{
-        left:8px;
-    }
-
-    .christmas-slider-next{
-        right:8px;
-    }
-
-    .christmas-slider-dots{
-        display:flex;
-        justify-content:center;
-        gap:7px;
-        margin-top:9px;
-    }
-
-    .christmas-slider-dots button{
-        width:8px;
-        height:8px;
-        padding:0;
-        border:0;
-        border-radius:50%;
-        background:rgba(255,255,255,0.45);
-        cursor:pointer;
-    }
-
-    .christmas-slider-dots button.active{
-        background:white;
-    }
-
-    .christmas-modal-hint{
-        margin-top:7px;
-    }
-}
-
 </style>
 </head>
 <body>
@@ -1524,40 +1401,12 @@ form{
             ×
         </button>
 
-        <div class="christmas-posters">
-
-            <a href="#contact" class="christmas-poster-link">
-                <img
-                    src="vanocni-cukrovi.webp"
-                    alt="Vánoční cukroví – nabídka Cukráren pro radost"
-                    class="christmas-modal-image">
-            </a>
-
-            <a href="#contact" class="christmas-poster-link">
-                <img
-                    src="vanocni_plakat.webp"
-                    alt="Bezlepkové a bezlaktózové RAW vánoční cukroví"
-                    class="christmas-modal-image">
-            </a>
-
-        </div>
-
-        <button class="christmas-slider-arrow christmas-slider-prev"
-                type="button"
-                aria-label="Předchozí nabídka">
-            ‹
-        </button>
-
-        <button class="christmas-slider-arrow christmas-slider-next"
-                type="button"
-                aria-label="Další nabídka">
-            ›
-        </button>
-
-        <div class="christmas-slider-dots">
-            <button class="active" type="button" aria-label="První nabídka"></button>
-            <button type="button" aria-label="Druhá nabídka"></button>
-        </div>
+        <a href="#contact" class="christmas-poster-link">
+            <img
+                src="vanocni_plakat.webp"
+                alt="Bezlepkové a bezlaktózové RAW vánoční cukroví"
+                class="christmas-modal-image">
+        </a>
 
         <div class="christmas-modal-hint">
             Kliknutím na plakát přejdete k objednávce
@@ -1593,12 +1442,12 @@ form{
     <div class="container christmas-banner-inner">
 
         <div class="christmas-banner-title">
-            VÁNOČNÍ CUKROVÍ 2026
-        </div>
+    RAW VÁNOČNÍ CUKROVÍ 2026
+</div>
 
-        <div class="christmas-banner-extra">
-            11 druhů cukroví • Dolská medovinka zdarma • RAW cukroví • vyzvednutí od 14. 12. 2026
-        </div>
+<div class="christmas-banner-extra">
+    Bezlepkové • Bezlaktózové • Slazené medem • 300 g za 650 Kč
+</div>
 
         <span class="christmas-banner-link">
             Zobrazit nabídku →
@@ -1975,6 +1824,18 @@ font-weight:600;
     </a>
 </p>
 
+<p>
+    <strong>Telefon:</strong>
+    <a href="tel:+420770600904" class="address-link">
+        +420 770 600 904
+    </a>
+</p>
+
+<p>
+    <strong>Otevírací doba:</strong>
+    Po–Pá 9:00–18:00 · So–Ne 10:00–18:00
+</p>
+
         <div class="branch-socials">
 
     <a href="#contact" class="btn btn-primary" style="margin-left:0;">
@@ -2023,6 +1884,18 @@ font-weight:600;
     <a href="https://maps.app.goo.gl/XCazi8QVC8LCTKQv9" target="_blank" class="address-link">
         Náměstí Jiřího z Lobkovic 15, 130 00 Praha Vinohrady
     </a>
+</p>
+
+<p>
+    <strong>Telefon:</strong>
+    <a href="tel:+420770600776" class="address-link">
+        +420 770 600 776
+    </a>
+</p>
+
+<p>
+    <strong>Otevírací doba:</strong>
+    Po–Pá 9:30–18:00 · So–Ne 10:00–17:00
 </p>
 
         <div class="branch-socials">
@@ -2074,6 +1947,18 @@ font-weight:600;
     <a href="https://maps.app.goo.gl/wTox27WcRWcojC8y9" target="_blank" class="address-link">
         Jana Palacha 506, 252 63 Praha Roztoky
     </a>
+</p>
+
+<p>
+    <strong>Telefon:</strong>
+    <a href="tel:+420770600104" class="address-link">
+        +420 770 600 104
+    </a>
+</p>
+
+<p>
+    <strong>Otevírací doba:</strong>
+    Po–Pá 8:30–18:00 · So–Ne 10:00–18:00
 </p>
 
         <div class="branch-socials">
@@ -2453,36 +2338,8 @@ const christmasModal = document.getElementById('christmasModal');
 const christmasModalClose = document.getElementById('christmasModalClose');
 const christmasBanner = document.getElementById('christmasBanner');
 
-const christmasPosterLinks =
-    document.querySelectorAll('.christmas-poster-link');
-
-const christmasPrev =
-    document.querySelector('.christmas-slider-prev');
-
-const christmasNext =
-    document.querySelector('.christmas-slider-next');
-
-const christmasDots =
-    document.querySelectorAll('.christmas-slider-dots button');
-
-let christmasSlide = 0;
-
 function closeChristmasModal(){
     christmasModal.style.display = 'none';
-}
-
-function showChristmasSlide(index){
-
-    christmasSlide = index;
-
-    christmasPosterLinks.forEach(link => {
-        link.style.transform =
-            `translateX(-${christmasSlide * 100}%)`;
-    });
-
-    christmasDots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === christmasSlide);
-    });
 }
 
 christmasModalClose.addEventListener('click', closeChristmasModal);
@@ -2493,30 +2350,8 @@ christmasModal.addEventListener('click', function(e){
     }
 });
 
-christmasPosterLinks.forEach(link => {
+document.querySelectorAll('.christmas-poster-link').forEach(link => {
     link.addEventListener('click', closeChristmasModal);
-});
-
-christmasNext.addEventListener('click', function(){
-    showChristmasSlide(
-        christmasSlide === christmasPosterLinks.length - 1
-            ? 0
-            : christmasSlide + 1
-    );
-});
-
-christmasPrev.addEventListener('click', function(){
-    showChristmasSlide(
-        christmasSlide === 0
-            ? christmasPosterLinks.length - 1
-            : christmasSlide - 1
-    );
-});
-
-christmasDots.forEach((dot, index) => {
-    dot.addEventListener('click', function(){
-        showChristmasSlide(index);
-    });
 });
 
 christmasBanner.addEventListener('click', function(){
