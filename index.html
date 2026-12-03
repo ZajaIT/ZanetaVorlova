@@ -949,6 +949,11 @@ footer p{
 .branch-nav{
     grid-template-columns:repeat(2,1fr);
 }
+  .branch-nav a:last-child{
+    grid-column:1 / -1;
+    width:calc((100% - 18px) / 2);
+    justify-self:center;
+}
 
 .about-grid,
 .contact-wrapper{
