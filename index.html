@@ -1398,6 +1398,37 @@ form{
     }
 
 }
+  /* TABLET – DORTY NA ZAKÁZKU */
+@media (min-width:769px) and (max-width:1100px){
+
+    .custom-cakes-content{
+        display:contents;
+    }
+
+    .custom-cakes-grid{
+        grid-template-columns:1fr 1fr;
+        column-gap:70px;
+        row-gap:0;
+    }
+
+    .custom-cakes-content h2,
+    .custom-cakes-content h3,
+    .custom-cakes-content p{
+        grid-column:1;
+    }
+
+    .custom-cakes-image{
+        grid-column:2;
+        grid-row:1 / 5;
+        align-self:center;
+    }
+
+    .custom-cakes-content p:last-child{
+        grid-column:1 / -1;
+        margin-bottom:0;
+    }
+
+}
 
 </style>
 </head>
