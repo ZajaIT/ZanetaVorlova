@@ -1429,6 +1429,16 @@ form{
     }
 
 }
+  /* TABLET – VYCENTROVÁNÍ POSLEDNÍ KARTY NABÍDKY */
+@media (min-width:769px) and (max-width:1100px){
+
+    .menu-grid > .menu-link:last-child:nth-child(odd){
+        grid-column:1 / -1;
+        width:calc((100% - 24px) / 2);
+        justify-self:center;
+    }
+
+}
 
 </style>
 </head>
